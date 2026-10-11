@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExampleHarmonyMod", "Mods\Examples\ExampleHarmonyMod\Source\ExampleHarmonyMod.csproj", "{5FF1C386-F166-403A-8E1B-6A0491AE51BB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SteamWorkshopEndToEndFixture", "Mods\Fixtures\SteamWorkshopDiscoveryFixture\Source\SteamWorkshopEndToEndFixture.csproj", "{F59D0DC7-6747-40B2-829C-40CD8DCD6169}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5FF1C386-F166-403A-8E1B-6A0491AE51BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5FF1C386-F166-403A-8E1B-6A0491AE51BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5FF1C386-F166-403A-8E1B-6A0491AE51BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5FF1C386-F166-403A-8E1B-6A0491AE51BB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F59D0DC7-6747-40B2-829C-40CD8DCD6169}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F59D0DC7-6747-40B2-829C-40CD8DCD6169}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F59D0DC7-6747-40B2-829C-40CD8DCD6169}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F59D0DC7-6747-40B2-829C-40CD8DCD6169}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

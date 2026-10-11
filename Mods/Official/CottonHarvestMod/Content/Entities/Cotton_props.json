@@ -1,0 +1,15 @@
+{
+  "abstract": false,
+  "parent": "Entity_Item_Resource_Crop_Technical_Abstract",
+  "name": "Entity_Item_Resource_Crop_Technical_Cotton",
+
+  "measurementUnit": "MeasurementUnit_Kilogram",
+  "cost": 30,
+  "weight": 1.0,
+  "stackSize": 1000,
+
+  "visualComp": {
+    "texture": "res://Data/Modding/mods/CottonHarvestMod/Entities/Cotton_texture.png",
+    "textureScale": [1.0, 1.0]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Mod_StarterTemplate",
+  "description": "ModDescription_StarterTemplate",
+  "minGameVersion": "0.2.9",
+  "modVersion": "1.0",
+  "dllFiles": [],
+  "dependencies": [],
+  "propertyPatches": []
+}

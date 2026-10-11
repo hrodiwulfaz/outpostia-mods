@@ -1,0 +1,9 @@
+{
+  "name": "Mod_ExampleHarmonyMod",
+  "description": "ModDescription_ExampleHarmonyMod",
+  "minGameVersion": "0.2.9",
+  "modVersion": "1.0.3",
+  "dependencies": [ "Mod_Harmony" ],
+  "loadAfter": [ "Mod_Harmony" ],
+  "propertyPatches": []
+}

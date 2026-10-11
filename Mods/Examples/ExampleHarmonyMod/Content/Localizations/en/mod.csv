@@ -1,0 +1,2 @@
+Mod_ExampleHarmonyMod,Harmony Example: Startup Logging
+ModDescription_ExampleHarmonyMod,"A minimal code-mod example that uses Harmony to log confirmation after Outpostia finishes initializing active mods."

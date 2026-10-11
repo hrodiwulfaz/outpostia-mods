@@ -1,0 +1,4 @@
+Mod_CottonHarvestMod,"Cotton Harvest Mod"
+ModDescription_CottonHarvestMod,"A mod that causes the Cotton Plant to drop Cotton instead of Cloth upon harvest and adds a tailoring recipe for converting Cotton into Cloth."
+Entity_Item_Resource_Crop_Technical_Cotton,"Cotton"
+Recipe_Crafting_Resources_Cloth,"Cloth"

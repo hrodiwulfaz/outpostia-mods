@@ -1,0 +1,9 @@
+{
+  "name": "Mod_SteamWorkshopPublishFixture",
+  "description": "ModDescription_SteamWorkshopPublishFixture",
+  "minGameVersion": "0.2.9",
+  "modVersion": "1.0.0",
+  "previewImage": "mods://Mod_SteamWorkshopPublishFixture/Preview/preview.jpg",
+  "tags": [ "balance" ],
+  "dependencies": [ "Mod_SteamWorkshopDiscoveryFixture" ]
+}

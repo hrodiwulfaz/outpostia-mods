@@ -1,0 +1,18 @@
+{
+  "name": "Mod_SteamWorkshopDiscoveryFixture",
+  "description": "ModDescription_SteamWorkshopDiscoveryFixture",
+  "minGameVersion": "0.2.9",
+  "modVersion": "1.1.0",
+  "previewImage": "mods://Mod_SteamWorkshopDiscoveryFixture/Preview/preview.jpg",
+  "tags": [ "animals", "balance" ],
+  "dependencies": [ "Mod_Harmony" ],
+  "loadAfter": [ "Mod_Harmony" ],
+  "propertyPatches": [
+    {
+      "propertiesNamePattern": "^Entity_Character_Animal_Cat$",
+      "operation": "Replace",
+      "targetFieldQuery": "$.cost",
+      "targetFieldValue": 54321
+    }
+  ]
+}

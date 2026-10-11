@@ -1,0 +1,2 @@
+Mod_SteamWorkshopDiscoveryFixture,Steam Workshop test fixture
+ModDescription_SteamWorkshopDiscoveryFixture,"Private developer fixture for validating Workshop download, JSON patches, code loading, and Harmony initialization."

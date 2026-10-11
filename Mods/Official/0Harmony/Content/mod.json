@@ -1,0 +1,21 @@
+{
+  "name": "Mod_Harmony",
+  "description": "ModDescription_Harmony",
+  "minGameVersion": "0.2.9",
+  "modVersion": "1.0",
+  "previewImage": "mods://Mod_Harmony/Preview/preview.jpg",
+  "dependencies": [],
+  "dllFiles": [
+    "Mono.Cecil.dll",
+    "Mono.Cecil.Mdb.dll",
+    "Mono.Cecil.Pdb.dll",
+    "Mono.Cecil.Rocks.dll",
+    "MonoMod.Utils.dll",
+    "MonoMod.Iced.dll",
+    "MonoMod.Core.dll",
+    "MonoMod.Backports.dll",
+    "MonoMod.ILHelpers.dll",
+    "0Harmony.dll"
+  ],
+  "propertyPatches": []
+}

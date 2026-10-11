@@ -1,0 +1,25 @@
+# Build outputs
+**/bin/
+**/obj/
+**/__pycache__/
+*.pyc
+/artifacts/
+/Mods/**/Content/lib/
+!/Mods/Official/0Harmony/Content/lib/
+
+# IDE state
+.idea/
+*.sln.DotSettings.user
+
+# Godot-generated files
+**/*.godot
+!project.godot
+**/*.log
+**/*.import
+**/*.meta
+**/*.translation
+**/*.mono
+data_*/
+mono_crash.*.json
+export.cfg
+export_presets.cfg

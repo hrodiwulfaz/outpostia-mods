@@ -1,0 +1,84 @@
+{
+  "propertyPatches": [
+    {
+      "description": "Add Example: Add custom field to an object",
+      "propertiesNamePattern": "^Entity_Character_Animal_Cat$",
+      "operation": "Add",
+      "targetFieldQuery": "$.animalComp",
+      "targetFieldValue": { "exampleModField": "This was added by ExampleJsonMod" }
+    },
+    {
+      "description": "Add Example: Add item to array",
+      "propertiesNamePattern": "^Entity_Character_Animal_Cat$",
+      "operation": "Add",
+      "targetFieldQuery": "$.produceComp.produce.ProduceType_Butcher",
+      "targetFieldValue": {
+        "name": "Entity_Item_Resource_Animal_Leather",
+        "amount": 1
+      }
+    },
+    {
+      "description": "Add Example: Add item to nested array using filter",
+      "propertiesNamePattern": "^Tile_Map_Conduit_AbstractLinked$",
+      "operation": "Add",
+      "targetFieldQuery": "$.visualComp.connectionComp.connections[?(@.name == 'TileConnector_MultiConduit')].layers",
+      "targetFieldValue": "Layer_Map_Zones"
+    },
+    {
+      "description": "Replace Example: Change a simple numeric value",
+      "propertiesNamePattern": "^Entity_Character_Animal_Cat$",
+      "operation": "Replace",
+      "targetFieldQuery": "$.cost",
+      "targetFieldValue": 5000
+    },
+    {
+      "description": "Replace Example: Change value in nested object",
+      "propertiesNamePattern": "^Entity_Character_Animal_Cat$",
+      "operation": "Replace",
+      "targetFieldQuery": "$.animalComp.fightBackChance",
+      "targetFieldValue": 0.9
+    },
+    {
+      "description": "Replace Example: Replace item amount in array using filter",
+      "propertiesNamePattern": "^Entity_Character_Animal_Cat$",
+      "operation": "Replace",
+      "targetFieldQuery": "$.produceComp.produce.ProduceType_Butcher[?(@.name == 'Entity_Item_Resource_Animal_Meat_RawMeat')].amount",
+      "targetFieldValue": 10
+    },
+    {
+      "description": "Remove Example: Remove a field from an object",
+      "propertiesNamePattern": "^Entity_Character_Animal_Dog$",
+      "operation": "Remove",
+      "targetFieldQuery": "$.temperaturePowerConsumerComp"
+    },
+    {
+      "description": "Remove Example: Remove element from array by filter",
+      "propertiesNamePattern": "^Entity_Character_Animal_Dog$",
+      "operation": "Remove",
+      "targetFieldQuery": "$.produceComp.produce.ProduceType_Butcher[?(@.name == 'Entity_Item_Resource_Waste_BioWaste')]"
+    },
+    {
+      "description": "Remove Example: Remove string from nested array",
+      "propertiesNamePattern": "^Tile_Map_Conduit_AbstractLinked$",
+      "operation": "Remove",
+      "targetFieldQuery": "$.visualComp.connectionComp.connections[?(@.name == 'TileConnector_MultiConduit')].layers[?(@ == 'Layer_Map_UI')]"
+    },
+    {
+      "description": "InsertBefore Example: Insert element before specific array item",
+      "propertiesNamePattern": "^Tile_Map_Conduit_AbstractLinked$",
+      "operation": "InsertBefore",
+      "targetFieldQuery": "$.visualComp.connectionComp.connections[?(@.name == 'TileConnector_MultiConduit')].layers",
+      "arrayElementQuery": "$[?(@ == 'Layer_Map_Conduit')]",
+      "targetFieldValue": "Layer_Map_Ground"
+    },
+    {
+      "description": "InsertAfter Example: Insert element after specific array item",
+      "propertiesNamePattern": "^Tile_Map_Conduit_AbstractLinked$",
+      "operation": "InsertAfter",
+      "targetFieldQuery": "$.visualComp.connectionComp.connections[?(@.name == 'TileConnector_MultiConduit')].layers",
+      "arrayElementQuery": "$[?(@ == 'Layer_Map_Conduit')]",
+      "targetFieldValue": "Layer_Map_Floor"
+    }
+  ],
+  "propertyPatchFiles": []
+}

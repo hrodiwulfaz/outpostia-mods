@@ -1,0 +1,48 @@
+{
+  "name": "Mod_CottonHarvestMod",
+  "description": "ModDescription_CottonHarvestMod",
+  "minGameVersion": "0.2.9",
+  "modVersion": "1.0",
+  "dllFiles": [],
+  "dependencies": [],
+  "propertyPatches": [
+    {
+      "propertiesNamePattern": "^Tile_Map_Plant_Crop_Technical_Cotton",
+      "operation": "Replace",
+      "targetFieldQuery": "$.produce",
+      "targetFieldValue": [
+        {
+          "name": "Entity_Item_Resource_Crop_Technical_Cotton",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "propertiesNamePattern": "^Recipes_Crafting_Tailoring",
+      "operation": "Add",
+      "targetFieldQuery": "$.recipes",
+      "targetFieldValue": {
+        "name": "Recipe_Crafting_Resources_Cloth",
+        "technologies": [ "Technology_BasicTailoring" ],
+        "category": "Category_Items_Clothing",
+        "type": "Entity",
+        "durationInMinutes": 15.0,
+        "workplaces": [ "Tag_Workbench_Tailoring" ],
+        "workpiece": "Entity_Item_Other_WorkpieceCrafting",
+        "job": "Job_Craft_Tailoring",
+        "produce": [ { "name": "Entity_Item_Resource_Fabric_Cloth", "amount": 1 } ],
+        "resources": [
+          {
+            "name": "RecipeResourceGroup_Resources",
+            "choice": [
+              {
+                "resourceName": "Entity_Item_Resource_Crop_Technical_Cotton",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

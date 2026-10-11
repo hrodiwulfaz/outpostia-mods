@@ -1,0 +1,17 @@
+{
+  "name": "Mod_ExampleJsonMod",
+  "description": "ModDescription_ExampleJsonMod",
+  "minGameVersion": "0.2.9",
+  "modVersion": "1.0",
+  "propertyPatches": [
+    {
+      "propertiesNamePattern": "^Layers_Map",
+      "operation": "Add",
+      "targetFieldQuery": "$",
+      "targetFieldValue": { "newKey": "This value will be added to the root", "array": ["this is also", "will be", "added to the root"] }
+    }
+  ],
+  "propertyPatchFiles": [
+    "Patches/ExamplePropsPatchesFile.json"
+  ]
+}
