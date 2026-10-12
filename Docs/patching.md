@@ -184,4 +184,5 @@ first:
 - Is the target an object where you expect an array, or the other way round?
 - Does another mod change the same field after yours?
 
-[Troubleshooting](troubleshooting.md) has more.
+[Troubleshooting](troubleshooting.md#see-what-each-patch-did) has more, and shows how to make the game list in
+its log what every patch did.

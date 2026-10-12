@@ -57,6 +57,47 @@ At start the game lists such mods under `Mods not loaded` and says why:
 6. Another mod that loads after yours may change the same field. See "Order" in [Patching game data](patching.md).
 7. You changed the file but did not restart the game.
 
+### See what each patch did
+
+When the list does not help, the game can write to the log what every patch of every enabled mod did. Create the
+file `config.json` in the game's user data folder, the one that holds `logs`. If the file is already there, add
+the two entries to its `configs` list.
+
+```json
+{
+  "enabled": true,
+  "configs": [
+    {
+      "class": "Outpostia.Data.Config.Configs.ConfigDebug",
+      "fields": { "Enabled": true }
+    },
+    {
+      "class": "Outpostia.Data.Config.Configs.ConfigDebug+Logging",
+      "fields": { "PropertyPatches": true }
+    }
+  ]
+}
+```
+
+Restart the game, open the newest log and search for `property patch`. Every patch has a line like this one,
+which names the mod, the name pattern, the operation and the query:
+
+```
+Mod_CottonHarvestMod: property patch '^Recipes_Crafting_Tailoring' (Add at '$.recipes') changed 1 definition(s): 'Recipes_Crafting_Tailoring'.
+```
+
+| The line ends with | Meaning |
+| --- | --- |
+| `changed 2 definition(s): 'A', 'B'.` | The patch changed these definitions |
+| `matched 1 definition(s) without changing anything: 'C'.` | The name pattern fits `C`, but `C` stayed as it was |
+| `matched no definition.` | The name pattern fits no definition |
+
+A definition stays as it was when the query found nothing in it, when it already had that value, or when the
+patch failed on it. One patch can have the first and the second line together.
+
+`Enabled` is the game's main debug switch. It also starts the game's debug console, which can be reached only
+from your own computer. Take the two entries out again when you are done.
+
 ## A patch was switched off
 
 A name pattern or a query that takes more than 10 seconds on one definition is switched off until the game is
