@@ -32,6 +32,9 @@ and the two keys in `Localizations/en/mod.csv` to your own, for example `Mod_<Au
 game refuses to publish a mod that still has the template's name, and a published mod never changes its `name`.
 [Your first mod](Docs/first-mod.md) goes through this step by step.
 
+`StarterTemplate.zip` in the top folder is the same template, packed for the game's `Install local mod`,
+`From archive…`.
+
 ## Build packages
 
 The package command takes an explicit list and requires a new output directory:
@@ -148,6 +151,9 @@ The Harmony runtime and the two fixtures under `Mods/Fixtures/` are private Work
 depends on Steamworks Workshop visibility and item permissions. Publish the same runtime packages used by release
 gathering, retaining the same mod identities. Installing a Workshop copy must not load a second instance of an
 already bundled mod.
+
+`StarterTemplate.zip` is built from `Mods/Examples/StarterTemplate` with `Tools/package.py --zip`. Build it again
+and replace the committed file whenever the template changes; a test fails while the two differ.
 
 Set `OUTPOSTIA_PROJECT_DIR` to the game checkout so the exclusion parity and fixture byte-identity tests run instead
 of being skipped:

@@ -9,7 +9,7 @@
   "stackSize": 1000,
 
   "visualComp": {
-    "texture": "res://Data/Modding/mods/CottonHarvestMod/Entities/Cotton_texture.png",
+    "texture": "mods://Mod_CottonHarvestMod/Entities/Cotton_texture.png",
     "textureScale": [1.0, 1.0]
   }
 }

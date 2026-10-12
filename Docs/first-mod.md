@@ -4,7 +4,7 @@ This page takes you from the empty starter template to a mod that changes one va
 
 ## 1. Get the starter template
 
-Download `StarterTemplate.zip` from the releases of this repository.
+Download [`StarterTemplate.zip`](../StarterTemplate.zip?raw=true). It is in the top folder of this repository.
 
 In the game open `Mods`, then the `Get mods` tab, then `Install local mod`, `From archive…`, and pick the ZIP.
 The game copies it into your local mods folder.

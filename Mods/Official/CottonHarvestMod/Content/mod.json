@@ -3,6 +3,8 @@
   "description": "ModDescription_CottonHarvestMod",
   "minGameVersion": "0.2.9",
   "modVersion": "1.0",
+  "previewImage": "mods://Mod_CottonHarvestMod/Preview/preview.png",
+  "tags": [ "items", "gameplay" ],
   "dllFiles": [],
   "dependencies": [],
   "propertyPatches": [

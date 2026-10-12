@@ -174,6 +174,14 @@ class RepositoryTests(unittest.TestCase):
         self.assertEqual(text_keys, {manifest["name"], manifest["description"]})
         self.assertEqual(manifest["propertyPatches"], [])
 
+    def test_committed_starter_template_zip_matches_the_template(self):
+        template = package.REPOSITORY_ROOT / "Mods/Examples/StarterTemplate/Content"
+        expected = {path.relative_to(template).as_posix(): path.read_bytes()
+                    for path in template.rglob("*") if path.is_file()}
+        with zipfile.ZipFile(package.REPOSITORY_ROOT / "StarterTemplate.zip") as archive:
+            packed = {name: archive.read(name) for name in archive.namelist() if not name.endswith("/")}
+        self.assertEqual(packed, expected)
+
     def test_harmony_package_carries_the_notices_of_the_libraries_it_redistributes(self):
         notices = (package.REPOSITORY_ROOT / "Mods/Official/0Harmony/Content/THIRD-PARTY-NOTICES.md").read_text("utf-8")
         for library in (package.REPOSITORY_ROOT / "Mods/Official/0Harmony/Content/lib").glob("*.dll"):
