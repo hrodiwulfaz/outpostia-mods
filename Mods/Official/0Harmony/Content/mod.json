@@ -2,7 +2,7 @@
   "name": "Mod_Harmony",
   "description": "ModDescription_Harmony",
   "minGameVersion": "0.2.9",
-  "modVersion": "1.0",
+  "modVersion": "1.1",
   "previewImage": "mods://Mod_Harmony/Preview/preview.jpg",
   "dependencies": [],
   "dllFiles": [
